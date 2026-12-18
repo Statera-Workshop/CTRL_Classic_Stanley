@@ -1,0 +1,17 @@
+{
+ "name": "ctrl_stanley",
+ "group": "CTRL",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "works, better than the reference",
+ "metric": "RMS tracking error (m)",
+ "value": 0.1514,
+ "chance": 46.9014,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-18 13:08",
+ "notes": "kinematic bicycle, sine road, 1 m offset, 0.02 rad steering bias"
+}
